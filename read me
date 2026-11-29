@@ -1,0 +1,68 @@
+# NUTRIX – Smart Nutrition & Wellness Platform
+
+## About the Project
+NUTRIX is a modern nutrition and wellness platform designed to make nutrition information accessible, understandable and personalized. It combines nutrition education, diet planning, food exploration and health-related nutritional tools in one platform.
+
+## Objectives
+- Promote healthy eating habits.
+- Provide personalized diet planning.
+- Improve nutrition awareness.
+- Make Indian food nutrition information accessible.
+- Support nutrition education through technology.
+
+## Main Features
+1. Home Page
+2. Nutrition Dashboard
+3. AI Nutritionist
+4. Personalized Diet Planner
+5. Indian Food Explorer
+6. Clinical Nutrition
+7. Nutrition Lab
+8. Learn & Discover
+
+## Technology Stack
+- Frontend: React.js
+- Backend: Node.js and Express.js
+- Database: MongoDB
+- UI Design: Google Stitch
+- Development Environment: Antigravity IDE
+- Version Control: Git and GitHub
+
+## Installation and Setup
+
+Clone the repository:
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+Navigate to the project folder:
+
+```bash
+cd nutrix
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Future Scope
+- Advanced AI-based nutrition assistance.
+- Dietitian and client dashboards.
+- Food label analysis.
+- Personalized meal recommendations.
+- Progress tracking and nutrition analytics.
+
+## Disclaimer
+NUTRIX is intended for nutrition education and general wellness support. It does not replace professional medical advice, diagnosis or treatment.
+
+## Project Status
+Development in progress.
